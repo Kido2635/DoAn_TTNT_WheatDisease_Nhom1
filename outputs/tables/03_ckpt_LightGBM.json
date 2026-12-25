@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "model_name": "LightGBM",
+    "model_family": "Gradient Boosting (Leaf-wise)",
+    "n_cv_candidates": 6,
+    "cv_train_macro_f1_mean": 0.9996,
+    "cv_macro_f1_mean": 0.7405,
+    "cv_macro_f1_std": 0.0113,
+    "cv_accuracy_mean": 0.7634,
+    "cv_accuracy_std": 0.0107,
+    "cv_search_time_sec": 110.6,
+    "refit_time_sec": 4.26,
+    "val_accuracy": 0.7454,
+    "val_macro_precision": 0.7459,
+    "val_macro_recall": 0.6983,
+    "val_macro_f1": 0.7107,
+    "val_weighted_f1": 0.7427,
+    "val_infer_ms_per_img": 0.0257,
+    "best_params": "{\"clf__subsample\": 0.8, \"clf__reg_lambda\": 5.0, \"clf__num_leaves\": 15, \"clf__n_estimators\": 240, \"clf__min_child_samples\": 20, \"clf__learning_rate\": 0.05, \"clf__colsample_bytree\": 0.08}"
+  },
+  "candidates": [
+    {
+      "model_name": "LightGBM",
+      "candidate_id": 1,
+      "params": "{\"clf__subsample\": 0.8, \"clf__reg_lambda\": 1.0, \"clf__num_leaves\": 15, \"clf__n_estimators\": 120, \"clf__min_child_samples\": 50, \"clf__learning_rate\": 0.05, \"clf__colsample_bytree\": 0.12}",
+      "cv_train_macro_f1_mean": 0.9972,
+      "cv_val_macro_f1_mean": 0.7189,
+      "cv_val_macro_f1_std": 0.0079,
+      "cv_val_acc_mean": 0.7416,
+      "cv_val_acc_std": 0.0099,
+      "mean_fit_time_sec": 2.44,
+      "is_best": false
+    },
+    {
+      "model_name": "LightGBM",
+      "candidate_id": 2,
+      "params": "{\"clf__subsample\": 0.8, \"clf__reg_lambda\": 1.0, \"clf__num_leaves\": 15, \"clf__n_estimators\": 120, \"clf__min_child_samples\": 20, \"clf__learning_rate\": 0.05, \"clf__colsample_bytree\": 0.12}",
+      "cv_train_macro_f1_mean": 0.9972,
+      "cv_val_macro_f1_mean": 0.7154,
+      "cv_val_macro_f1_std": 0.0088,
+      "cv_val_acc_mean": 0.7383,
+      "cv_val_acc_std": 0.0082,
+      "mean_fit_time_sec": 2.58,
+      "is_best": false
+    },
+    {
+      "model_name": "LightGBM",
+      "candidate_id": 3,
+      "params": "{\"clf__subsample\": 0.8, \"clf__reg_lambda\": 5.0, \"clf__num_leaves\": 15, \"clf__n_estimators\": 180, \"clf__min_child_samples\": 50, \"clf__learning_rate\": 0.05, \"clf__colsample_bytree\": 0.12}",
+      "cv_train_macro_f1_mean": 0.9987,
+      "cv_val_macro_f1_mean": 0.7324,
+      "cv_val_macro_f1_std": 0.0107,
+      "cv_val_acc_mean": 0.7538,
+      "cv_val_acc_std": 0.0091,
+      "mean_fit_time_sec": 3.41,
+      "is_best": false
+    },
+    {
+      "model_name": "LightGBM",
+      "candidate_id": 4,
+      "params": "{\"clf__subsample\": 0.8, \"clf__reg_lambda\": 5.0, \"clf__num_leaves\": 15, \"clf__n_estimators\": 240, \"clf__min_child_samples\": 20, \"clf__learning_rate\": 0.05, \"clf__colsample_bytree\": 0.08}",
+      "cv_train_macro_f1_mean": 0.9996,
+      "cv_val_macro_f1_mean": 0.7405,
+      "cv_val_macro_f1_std": 0.0113,
+      "cv_val_acc_mean": 0.7634,
+      "cv_val_acc_std": 0.0107,
+      "mean_fit_time_sec": 3.88,
+      "is_best": true
+    },
+    {
+      "model_name": "LightGBM",
+      "candidate_id": 5,
+      "params": "{\"clf__subsample\": 0.8, \"clf__reg_lambda\": 1.0, \"clf__num_leaves\": 15, \"clf__n_estimators\": 120, \"clf__min_child_samples\": 20, \"clf__learning_rate\": 0.12, \"clf__colsample_bytree\": 0.12}",
+      "cv_train_macro_f1_mean": 1.0,
+      "cv_val_macro_f1_mean": 0.7241,
+      "cv_val_macro_f1_std": 0.0095,
+      "cv_val_acc_mean": 0.749,
+      "cv_val_acc_std": 0.0081,
+      "mean_fit_time_sec": 2.56,
+      "is_best": false
+    },
+    {
+      "model_name": "LightGBM",
+      "candidate_id": 6,
+      "params": "{\"clf__subsample\": 0.8, \"clf__reg_lambda\": 1.0, \"clf__num_leaves\": 31, \"clf__n_estimators\": 180, \"clf__min_child_samples\": 35, \"clf__learning_rate\": 0.05, \"clf__colsample_bytree\": 0.12}",
+      "cv_train_macro_f1_mean": 1.0,
+      "cv_val_macro_f1_mean": 0.7317,
+      "cv_val_macro_f1_std": 0.0111,
+      "cv_val_acc_mean": 0.7577,
+      "cv_val_acc_std": 0.0088,
+      "mean_fit_time_sec": 5.43,
+      "is_best": false
+    }
+  ]
+}

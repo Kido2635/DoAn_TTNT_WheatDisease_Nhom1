@@ -1,0 +1,5 @@
+model_name,branch,arch,params_m,infer_ms_per_img,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,fn_to_healthy_count,fn_to_healthy_rate_pct
+convnext_tiny_base,Deep Learning (Fine-tuned),convnext_tiny,27.832,6.0892,0.8858,0.8719,0.8739,0.8717,0.8861,14,0.94
+resnet50_base,Deep Learning (Fine-tuned),resnet50,23.539,5.332,0.8657,0.8521,0.848,0.8476,0.8668,19,1.28
+mobilenet_v3_large_base,Deep Learning (Fine-tuned),mobilenet_v3_large,4.221,8.1622,0.8541,0.828,0.8342,0.8304,0.854,16,1.08
+SVM_RBF,Classical ML (ResNet50+PCA),SVM_RBF,,3.5801,0.8046,0.7999,0.7716,0.7818,0.8041,26,1.75

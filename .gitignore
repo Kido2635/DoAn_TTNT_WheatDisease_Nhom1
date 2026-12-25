@@ -1,0 +1,33 @@
+# Python / Virtualenv / Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw dataset & backup archives
+data/
+archive/
+archive.zip
+src.zip
+
+# Generated preprocessed data & heavy binary artifacts
+data_processed/
+outputs/features/
+outputs/models/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Hướng A: trọng số tải về, thư mục train YOLO, cache
+/*.pt
+.cache/
+outputs/yolo_runs/
+
+# Thư mục gom file nộp (bản sao cục bộ để nộp Moodle/LMS)
+Nop_Bai_DoAn_TTNT/
+docs/report/Bao_cao_DoAn_TTNT.docx

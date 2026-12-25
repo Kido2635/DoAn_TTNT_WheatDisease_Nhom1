@@ -1,0 +1,110 @@
+{
+  "sam_model": "mobile_sam.pt",
+  "points_preset": "center",
+  "points_xy_224": [
+    [
+      112,
+      112
+    ]
+  ],
+  "min_area": 0.05,
+  "max_area": 0.97,
+  "background": "black (pixel = 0)",
+  "n_images": 10887,
+  "fallback_rate_overall": 0.2854,
+  "mean_mask_area_ratio": 0.3285,
+  "per_class": [
+    {
+      "label_name": "Aphid",
+      "n": 870,
+      "fallback_rate": 0.2931,
+      "mean_mask_area": 0.3145
+    },
+    {
+      "label_name": "Black Rust",
+      "n": 330,
+      "fallback_rate": 0.4242,
+      "mean_mask_area": 0.3071
+    },
+    {
+      "label_name": "Blast",
+      "n": 587,
+      "fallback_rate": 0.2589,
+      "mean_mask_area": 0.4569
+    },
+    {
+      "label_name": "Brown Rust",
+      "n": 1212,
+      "fallback_rate": 0.1559,
+      "mean_mask_area": 0.3982
+    },
+    {
+      "label_name": "Common Root Rot",
+      "n": 580,
+      "fallback_rate": 0.2879,
+      "mean_mask_area": 0.3641
+    },
+    {
+      "label_name": "Fusarium Head Blight",
+      "n": 645,
+      "fallback_rate": 0.2636,
+      "mean_mask_area": 0.3221
+    },
+    {
+      "label_name": "Healthy",
+      "n": 1036,
+      "fallback_rate": 0.3176,
+      "mean_mask_area": 0.2348
+    },
+    {
+      "label_name": "Leaf Blight",
+      "n": 616,
+      "fallback_rate": 0.2289,
+      "mean_mask_area": 0.3016
+    },
+    {
+      "label_name": "Mildew",
+      "n": 1131,
+      "fallback_rate": 0.3563,
+      "mean_mask_area": 0.2041
+    },
+    {
+      "label_name": "Mite",
+      "n": 771,
+      "fallback_rate": 0.3593,
+      "mean_mask_area": 0.3344
+    },
+    {
+      "label_name": "Septoria",
+      "n": 349,
+      "fallback_rate": 0.5817,
+      "mean_mask_area": 0.1261
+    },
+    {
+      "label_name": "Smut",
+      "n": 525,
+      "fallback_rate": 0.3314,
+      "mean_mask_area": 0.3512
+    },
+    {
+      "label_name": "Stem Fly",
+      "n": 172,
+      "fallback_rate": 0.2267,
+      "mean_mask_area": 0.2257
+    },
+    {
+      "label_name": "Tan Spot",
+      "n": 712,
+      "fallback_rate": 0.302,
+      "mean_mask_area": 0.3086
+    },
+    {
+      "label_name": "Yellow Rust",
+      "n": 1351,
+      "fallback_rate": 0.1873,
+      "mean_mask_area": 0.4643
+    }
+  ],
+  "elapsed_sec_this_run": 0.4,
+  "is_smoke_test": false
+}

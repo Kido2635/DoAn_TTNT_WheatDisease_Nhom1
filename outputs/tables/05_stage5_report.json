@@ -1,0 +1,313 @@
+{
+  "random_seed": 42,
+  "test_set_count": 1638,
+  "champion_overall": {
+    "model_name": "convnext_tiny_base",
+    "arch": "convnext_tiny",
+    "params_m": 27.832,
+    "test_macro_f1": 0.8717,
+    "test_accuracy": 0.8858,
+    "test_macro_precision": 0.8719,
+    "test_macro_recall": 0.8739,
+    "test_weighted_f1": 0.8861,
+    "batch_infer_ms_per_img": 6.0892,
+    "single_image_latency_ms": 10.2776,
+    "fn_to_healthy_count": 14,
+    "fn_to_healthy_rate_pct": 0.94
+  },
+  "ml_vs_dl_gain": {
+    "ml_model": "SVM_RBF",
+    "ml_test_macro_f1": 0.7818,
+    "ml_test_accuracy": 0.8046,
+    "macro_f1_gain": 0.0899,
+    "accuracy_gain": 0.0812,
+    "ml_fn_to_healthy_count": 26,
+    "dl_fn_to_healthy_count": 14
+  },
+  "metric_justification": {
+    "primary_metric": "Macro F1",
+    "reason_macro_f1": "Dữ liệu 15 lớp mất cân bằng 7.85x (Yellow Rust 1,351 vs Stem Fly 172); Macro F1 tính trọng số bằng nhau cho mỗi lớp nên không bị che khuất bởi các lớp đa số.",
+    "why_not_iou": "IoU (Intersection over Union) chỉ dùng cho bài toán Object Detection (bounding box) hoặc Semantic Segmentation (pixel mask). Bài toán này là Image Classification cấp ảnh (1 nhãn/ảnh), không có box/mask ground-truth."
+  },
+  "final_test_comparison": [
+    {
+      "model_name": "SVM_RBF",
+      "branch": "Classical ML (ResNet50+PCA)",
+      "arch": "SVM_RBF",
+      "params_m": NaN,
+      "infer_ms_per_img": 3.5801,
+      "test_accuracy": 0.8046,
+      "test_macro_precision": 0.7999,
+      "test_macro_recall": 0.7716,
+      "test_macro_f1": 0.7818,
+      "test_weighted_f1": 0.8041,
+      "fn_to_healthy_count": 26,
+      "fn_to_healthy_rate_pct": 1.75
+    },
+    {
+      "model_name": "mobilenet_v3_large_base",
+      "branch": "Deep Learning (Fine-tuned)",
+      "arch": "mobilenet_v3_large",
+      "params_m": 4.221,
+      "infer_ms_per_img": 8.1622,
+      "test_accuracy": 0.8541,
+      "test_macro_precision": 0.828,
+      "test_macro_recall": 0.8342,
+      "test_macro_f1": 0.8304,
+      "test_weighted_f1": 0.854,
+      "fn_to_healthy_count": 16,
+      "fn_to_healthy_rate_pct": 1.08
+    },
+    {
+      "model_name": "resnet50_base",
+      "branch": "Deep Learning (Fine-tuned)",
+      "arch": "resnet50",
+      "params_m": 23.539,
+      "infer_ms_per_img": 5.332,
+      "test_accuracy": 0.8657,
+      "test_macro_precision": 0.8521,
+      "test_macro_recall": 0.848,
+      "test_macro_f1": 0.8476,
+      "test_weighted_f1": 0.8668,
+      "fn_to_healthy_count": 19,
+      "fn_to_healthy_rate_pct": 1.28
+    },
+    {
+      "model_name": "convnext_tiny_base",
+      "branch": "Deep Learning (Fine-tuned)",
+      "arch": "convnext_tiny",
+      "params_m": 27.832,
+      "infer_ms_per_img": 6.0892,
+      "test_accuracy": 0.8858,
+      "test_macro_precision": 0.8719,
+      "test_macro_recall": 0.8739,
+      "test_macro_f1": 0.8717,
+      "test_weighted_f1": 0.8861,
+      "fn_to_healthy_count": 14,
+      "fn_to_healthy_rate_pct": 0.94
+    }
+  ],
+  "worst_5_classes_on_test": [
+    {
+      "label_id": 13,
+      "label_name": "Tan Spot",
+      "test_support": 107,
+      "precision": 0.625,
+      "recall": 0.7009,
+      "f1_score": 0.6608
+    },
+    {
+      "label_id": 7,
+      "label_name": "Leaf Blight",
+      "test_support": 93,
+      "precision": 0.7529,
+      "recall": 0.6882,
+      "f1_score": 0.7191
+    },
+    {
+      "label_id": 1,
+      "label_name": "Black Rust",
+      "test_support": 50,
+      "precision": 0.7593,
+      "recall": 0.82,
+      "f1_score": 0.7885
+    },
+    {
+      "label_id": 11,
+      "label_name": "Smut",
+      "test_support": 79,
+      "precision": 0.8696,
+      "recall": 0.7595,
+      "f1_score": 0.8108
+    },
+    {
+      "label_id": 9,
+      "label_name": "Mite",
+      "test_support": 116,
+      "precision": 0.9029,
+      "recall": 0.8017,
+      "f1_score": 0.8493
+    }
+  ],
+  "best_5_classes_on_test": [
+    {
+      "label_id": 14,
+      "label_name": "Yellow Rust",
+      "test_support": 203,
+      "precision": 0.9853,
+      "recall": 0.9901,
+      "f1_score": 0.9877
+    },
+    {
+      "label_id": 6,
+      "label_name": "Healthy",
+      "test_support": 156,
+      "precision": 0.9157,
+      "recall": 0.9744,
+      "f1_score": 0.9441
+    },
+    {
+      "label_id": 5,
+      "label_name": "Fusarium Head Blight",
+      "test_support": 97,
+      "precision": 0.9479,
+      "recall": 0.9381,
+      "f1_score": 0.943
+    },
+    {
+      "label_id": 10,
+      "label_name": "Septoria",
+      "test_support": 53,
+      "precision": 0.8966,
+      "recall": 0.9811,
+      "f1_score": 0.9369
+    },
+    {
+      "label_id": 8,
+      "label_name": "Mildew",
+      "test_support": 170,
+      "precision": 0.9627,
+      "recall": 0.9118,
+      "f1_score": 0.9366
+    }
+  ],
+  "closed_loop_hard_pairs_g2_to_g5": [
+    {
+      "pair": "Aphid <-> Mite",
+      "g2_knn15_overlap_pct": 15.1,
+      "ml_test_total_err": 24,
+      "ml_test_a_to_b_pct": 12.21,
+      "ml_test_b_to_a_pct": 6.9,
+      "dl_test_total_err": 9,
+      "dl_test_a_to_b_pct": 1.53,
+      "dl_test_b_to_a_pct": 6.03
+    },
+    {
+      "pair": "Leaf Blight <-> Tan Spot",
+      "g2_knn15_overlap_pct": 15.39,
+      "ml_test_total_err": 20,
+      "ml_test_a_to_b_pct": 13.98,
+      "ml_test_b_to_a_pct": 6.54,
+      "dl_test_total_err": 16,
+      "dl_test_a_to_b_pct": 12.9,
+      "dl_test_b_to_a_pct": 3.74
+    },
+    {
+      "pair": "Aphid <-> Stem Fly",
+      "g2_knn15_overlap_pct": 10.28,
+      "ml_test_total_err": 4,
+      "ml_test_a_to_b_pct": 0.0,
+      "ml_test_b_to_a_pct": 15.38,
+      "dl_test_total_err": 0,
+      "dl_test_a_to_b_pct": 0.0,
+      "dl_test_b_to_a_pct": 0.0
+    },
+    {
+      "pair": "Blast <-> Smut",
+      "g2_knn15_overlap_pct": 8.49,
+      "ml_test_total_err": 0,
+      "ml_test_a_to_b_pct": 0.0,
+      "ml_test_b_to_a_pct": 0.0,
+      "dl_test_total_err": 4,
+      "dl_test_a_to_b_pct": 1.14,
+      "dl_test_b_to_a_pct": 3.8
+    },
+    {
+      "pair": "Healthy <-> Septoria",
+      "g2_knn15_overlap_pct": 7.09,
+      "ml_test_total_err": 3,
+      "ml_test_a_to_b_pct": 0.0,
+      "ml_test_b_to_a_pct": 5.66,
+      "dl_test_total_err": 1,
+      "dl_test_a_to_b_pct": 0.0,
+      "dl_test_b_to_a_pct": 1.89
+    }
+  ],
+  "gradcam_cases": {
+    "correct": [
+      {
+        "index": 161,
+        "true_id": 1,
+        "pred_id": 1,
+        "true_name": "Black Rust",
+        "pred_name": "Black Rust",
+        "confidence": 0.9967,
+        "category": "correct"
+      },
+      {
+        "index": 1307,
+        "true_id": 12,
+        "pred_id": 12,
+        "true_name": "Stem Fly",
+        "pred_name": "Stem Fly",
+        "confidence": 0.9954,
+        "category": "correct"
+      },
+      {
+        "index": 883,
+        "true_id": 7,
+        "pred_id": 7,
+        "true_name": "Leaf Blight",
+        "pred_name": "Leaf Blight",
+        "confidence": 0.9922,
+        "category": "correct"
+      },
+      {
+        "index": 1336,
+        "true_id": 13,
+        "pred_id": 13,
+        "true_name": "Tan Spot",
+        "pred_name": "Tan Spot",
+        "confidence": 0.992,
+        "category": "correct"
+      }
+    ],
+    "errors": [
+      {
+        "index": 1609,
+        "true_id": 14,
+        "pred_id": 6,
+        "true_name": "Yellow Rust",
+        "pred_name": "Healthy",
+        "confidence": 0.8799,
+        "category": "fn_to_healthy"
+      },
+      {
+        "index": 840,
+        "true_id": 7,
+        "pred_id": 13,
+        "true_name": "Leaf Blight",
+        "pred_name": "Tan Spot",
+        "confidence": 0.9646,
+        "category": "hard_pair_g2"
+      },
+      {
+        "index": 848,
+        "true_id": 7,
+        "pred_id": 13,
+        "true_name": "Leaf Blight",
+        "pred_name": "Tan Spot",
+        "confidence": 0.9622,
+        "category": "hard_pair_g2"
+      },
+      {
+        "index": 1328,
+        "true_id": 13,
+        "pred_id": 7,
+        "true_name": "Tan Spot",
+        "pred_name": "Leaf Blight",
+        "confidence": 0.9225,
+        "category": "hard_pair_g2"
+      }
+    ]
+  },
+  "saved_figures": [
+    "outputs/figures/05_ml_vs_dl_test_comparison.png",
+    "outputs/figures/05_test_confusion_matrix.png",
+    "outputs/figures/05_gradcam_correct_and_errors.png"
+  ],
+  "zero_leakage_checks": {
+    "test_md5_matches_pca_npz": true,
+    "test_md5_disjoint_from_train_val": true
+  }
+}

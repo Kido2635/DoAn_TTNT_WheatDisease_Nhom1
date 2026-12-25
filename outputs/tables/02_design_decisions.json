@@ -1,0 +1,179 @@
+{
+  "random_seed": 42,
+  "decision_1_imbalance_and_metric": {
+    "imbalance_ratio_all": 7.85,
+    "imbalance_ratio_train": 7.88,
+    "max_class_all": {
+      "name": "Yellow Rust",
+      "count": 1351
+    },
+    "min_class_all": {
+      "name": "Stem Fly",
+      "count": 172
+    },
+    "primary_metric": "f1_macro",
+    "ml_strategy": "class_weight='balanced'",
+    "dl_strategy": "Weighted CrossEntropyLoss computed strictly on train split",
+    "class_weights_balanced_train": {
+      "0": 0.8345,
+      "1": 2.2061,
+      "2": 1.2345,
+      "3": 0.5983,
+      "4": 1.2498,
+      "5": 1.1251,
+      "6": 0.7008,
+      "7": 1.18,
+      "8": 0.6415,
+      "9": 0.9414,
+      "10": 2.0881,
+      "11": 1.3826,
+      "12": 4.2283,
+      "13": 1.0189,
+      "14": 0.5369
+    },
+    "class_weights_sqrt_train": {
+      "0": 0.8267,
+      "1": 1.3441,
+      "2": 1.0055,
+      "3": 0.7,
+      "4": 1.0116,
+      "5": 0.9598,
+      "6": 0.7576,
+      "7": 0.983,
+      "8": 0.7248,
+      "9": 0.878,
+      "10": 1.3076,
+      "11": 1.064,
+      "12": 1.8608,
+      "13": 0.9134,
+      "14": 0.6631
+    }
+  },
+  "decision_2_color_preserving_augmentation": {
+    "rationale": "Kênh màu RGB và sắc độ Hue (HSV) phân tách rõ giữa các nhóm bệnh rỉ sắt (Yellow/Brown/Black Rust) và lá khỏe (Healthy). Tuyệt đối không đảo mạnh Hue.",
+    "train_augmentation_policy": {
+      "RandomHorizontalFlip": {
+        "p": 0.5
+      },
+      "RandomVerticalFlip": {
+        "p": 0.3
+      },
+      "RandomRotation": {
+        "degrees": 15
+      },
+      "RandomResizedCrop": {
+        "size": 224,
+        "scale": [
+          0.8,
+          1.0
+        ]
+      },
+      "ColorJitter": {
+        "brightness": 0.15,
+        "contrast": 0.15,
+        "saturation": 0.1,
+        "hue": 0.02
+      }
+    }
+  },
+  "decision_3_pca_features_for_classical_ml": {
+    "backbone": "resnet50_imagenet1k_v2_frozen",
+    "raw_dim": 2048,
+    "pca_n_components_95": 1285,
+    "pca_explained_variance_95": 0.950107,
+    "features_pca_path": "outputs/features/features_pca.npz",
+    "fitted_strictly_on": "train"
+  },
+  "decision_4_unsupervised_hard_pairs_hypothesis": {
+    "kmeans_k15_ari": 0.1493,
+    "kmeans_k15_nmi": 0.3443,
+    "kmeans_k15_purity": 0.3931,
+    "best_silhouette_k": 5,
+    "best_silhouette_score": 0.1781,
+    "silhouette_at_k15": -0.0206,
+    "top3_confused_pairs": [
+      {
+        "class_a": "Aphid",
+        "class_b": "Mite",
+        "pair": "Aphid <-> Mite",
+        "knn15_a_to_b_pct": 13.82,
+        "knn15_b_to_a_pct": 16.39,
+        "knn15_sym_overlap_pct": 15.1,
+        "kmeans15_cluster_cosine": 0.9929,
+        "combined_overlap_score": 0.4457
+      },
+      {
+        "class_a": "Leaf Blight",
+        "class_b": "Tan Spot",
+        "pair": "Leaf Blight <-> Tan Spot",
+        "knn15_a_to_b_pct": 16.76,
+        "knn15_b_to_a_pct": 14.02,
+        "knn15_sym_overlap_pct": 15.39,
+        "kmeans15_cluster_cosine": 0.981,
+        "combined_overlap_score": 0.4434
+      },
+      {
+        "class_a": "Aphid",
+        "class_b": "Stem Fly",
+        "pair": "Aphid <-> Stem Fly",
+        "knn15_a_to_b_pct": 4.22,
+        "knn15_b_to_a_pct": 16.33,
+        "knn15_sym_overlap_pct": 10.28,
+        "kmeans15_cluster_cosine": 0.9956,
+        "combined_overlap_score": 0.4153
+      }
+    ],
+    "top5_confused_pairs": [
+      {
+        "class_a": "Aphid",
+        "class_b": "Mite",
+        "pair": "Aphid <-> Mite",
+        "knn15_a_to_b_pct": 13.82,
+        "knn15_b_to_a_pct": 16.39,
+        "knn15_sym_overlap_pct": 15.1,
+        "kmeans15_cluster_cosine": 0.9929,
+        "combined_overlap_score": 0.4457
+      },
+      {
+        "class_a": "Leaf Blight",
+        "class_b": "Tan Spot",
+        "pair": "Leaf Blight <-> Tan Spot",
+        "knn15_a_to_b_pct": 16.76,
+        "knn15_b_to_a_pct": 14.02,
+        "knn15_sym_overlap_pct": 15.39,
+        "kmeans15_cluster_cosine": 0.981,
+        "combined_overlap_score": 0.4434
+      },
+      {
+        "class_a": "Aphid",
+        "class_b": "Stem Fly",
+        "pair": "Aphid <-> Stem Fly",
+        "knn15_a_to_b_pct": 4.22,
+        "knn15_b_to_a_pct": 16.33,
+        "knn15_sym_overlap_pct": 10.28,
+        "kmeans15_cluster_cosine": 0.9956,
+        "combined_overlap_score": 0.4153
+      },
+      {
+        "class_a": "Blast",
+        "class_b": "Smut",
+        "pair": "Blast <-> Smut",
+        "knn15_a_to_b_pct": 6.81,
+        "knn15_b_to_a_pct": 10.17,
+        "knn15_sym_overlap_pct": 8.49,
+        "kmeans15_cluster_cosine": 0.9665,
+        "combined_overlap_score": 0.3935
+      },
+      {
+        "class_a": "Healthy",
+        "class_b": "Septoria",
+        "pair": "Healthy <-> Septoria",
+        "knn15_a_to_b_pct": 2.72,
+        "knn15_b_to_a_pct": 11.47,
+        "knn15_sym_overlap_pct": 7.09,
+        "kmeans15_cluster_cosine": 0.9924,
+        "combined_overlap_score": 0.3934
+      }
+    ]
+  }
+}

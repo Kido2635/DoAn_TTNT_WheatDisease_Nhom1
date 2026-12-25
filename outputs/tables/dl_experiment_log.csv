@@ -1,0 +1,7 @@
+exp_id,round,arch,arch_display,params_m,batch_size,lr_ft,weight_decay,dropout,label_smoothing,best_epoch,epochs_ran,train_time_sec,val_accuracy,val_macro_precision,val_macro_recall,val_macro_f1,val_weighted_f1,val_infer_ms_per_img,checkpoint_path
+convnext_tiny_base,round1_arch_compare,convnext_tiny,ConvNeXt-Tiny,27.832,32,0.0001,0.01,0.2,0.05,17,18,394.3,0.8895,0.8837,0.8769,0.8786,0.8894,0.8334,outputs/models/04_dl_convnext_tiny_base.pth
+convnext_tiny_tune_low_lr_ls01,round2_hyperparam_tuning,convnext_tiny,ConvNeXt-Tiny,27.832,32,5e-05,0.01,0.3,0.1,11,16,330.6,0.8834,0.8711,0.8728,0.8708,0.8837,0.8582,outputs/models/04_dl_convnext_tiny_tune_low_lr_ls01.pth
+convnext_tiny_tune_reg_ls00,round2_hyperparam_tuning,convnext_tiny,ConvNeXt-Tiny,27.832,32,0.0001,0.03,0.35,0.0,18,18,524.3,0.8797,0.8767,0.8606,0.8663,0.8805,0.7911,outputs/models/04_dl_convnext_tiny_tune_reg_ls00.pth
+resnet50_base,round1_arch_compare,resnet50,ResNet50,23.539,64,0.0001,0.01,0.2,0.05,14,18,326.4,0.862,0.8554,0.8424,0.8464,0.8619,0.9333,outputs/models/04_dl_resnet50_base.pth
+mobilenet_v3_large_base,round1_arch_compare,mobilenet_v3_large,MobileNetV3-Large,4.221,64,0.0001,0.01,0.2,0.05,14,18,253.7,0.862,0.8475,0.8444,0.8451,0.8615,0.6287,outputs/models/04_dl_mobilenet_v3_large_base.pth
+convnext_tiny_tune_high_lr_wd005,round2_hyperparam_tuning,convnext_tiny,ConvNeXt-Tiny,27.832,32,0.0002,0.005,0.2,0.05,5,10,342.6,0.8565,0.8521,0.8401,0.8429,0.8581,0.9456,outputs/models/04_dl_convnext_tiny_tune_high_lr_wd005.pth

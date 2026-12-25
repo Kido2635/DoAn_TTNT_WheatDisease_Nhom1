@@ -1,0 +1,10 @@
+step,count,note
+"1. Thư mục ẩn/rác bị bỏ qua (.ipynb_checkpoints, ...)",0,Loại ngay khi quét đệ quy
+2. Tệp ẩn / tệp hệ thống bị bỏ qua,0,".DS_Store, Thumbs.db, ..."
+3. Tệp không phải định dạng ảnh bị bỏ qua,0,Đuôi không hợp lệ
+4. Tổng tệp ảnh ứng viên kiểm tra,14154,"Từ data/train, valid, test gốc"
+5. Ảnh lỗi/hỏng bị loại (PIL verify + load),0,Không đọc được hoặc bị cắt cụt
+6. Ảnh đọc hợp lệ trước khi khử trùng,14154,Đã tính xong MD5 & dHash
+7. Ảnh trùng MD5 mâu thuẫn nhãn bị loại,582,Thuộc 256 nhóm MD5 mâu thuẫn
+8. Ảnh trùng MD5 cùng nhãn bị loại (tổng),2685,Nội split: 1689 | Xuyên split gốc: 996
+9. Tổng số ảnh sạch duy nhất giữ lại,10887,Chia bằng group_aware_stratified_split_70_15_15

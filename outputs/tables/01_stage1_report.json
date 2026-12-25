@@ -1,0 +1,93 @@
+{
+  "random_seed": 42,
+  "image_size": [
+    224,
+    224
+  ],
+  "num_classes": 15,
+  "split_method": "group_aware_stratified_split_70_15_15",
+  "orig_leakage_audit": {
+    "valid_unique_md5": 295,
+    "test_unique_md5": 741,
+    "train_unique_md5": 10888,
+    "overlap_valid_and_test": 295,
+    "overlap_valid_and_train": 193,
+    "overlap_test_and_train": 486
+  },
+  "cleaning": {
+    "ignored_directories": 0,
+    "hidden_or_system_files": 0,
+    "non_image_files": 0,
+    "corrupt_images": 0,
+    "valid_before_dedup": 14154,
+    "conflict_md5_groups": 256,
+    "conflict_files_removed": 582,
+    "same_label_dup_removed": 2685,
+    "within_split_dup_removed": 1689,
+    "cross_split_dup_removed": 996,
+    "cross_split_leak_md5_groups": 588,
+    "clean_unique_images": 10887
+  },
+  "dhash_near_duplicate_audit": {
+    "hamming_threshold": 4,
+    "exact_dhash_pairs_hamming_0": 934,
+    "near_dhash_pairs_hamming_1_to_4": 843,
+    "cross_label_near_pairs": 160,
+    "total_dhash_groups": 9458,
+    "multi_image_near_dup_groups": 1173,
+    "images_in_multi_groups": 2602,
+    "largest_near_dup_group_size": 7
+  },
+  "storage": {
+    "raw_valid_images_mb": 6280.57,
+    "resized_224_images_mb": 351.32,
+    "images_224_tar_mb": 369.95,
+    "size_reduction_pct": 94.41
+  },
+  "original_vs_new_split": [
+    {
+      "split_role": "train",
+      "original_split_name": "train",
+      "original_count_valid_imgs": 13104,
+      "original_pct": 92.58,
+      "new_stratified_count": 7611,
+      "new_stratified_pct": 69.91
+    },
+    {
+      "split_role": "val",
+      "original_split_name": "valid",
+      "original_count_valid_imgs": 300,
+      "original_pct": 2.12,
+      "new_stratified_count": 1638,
+      "new_stratified_pct": 15.05
+    },
+    {
+      "split_role": "test",
+      "original_split_name": "test",
+      "original_count_valid_imgs": 750,
+      "original_pct": 5.3,
+      "new_stratified_count": 1638,
+      "new_stratified_pct": 15.05
+    }
+  ],
+  "orig_image_modes": {
+    "RGB": 10032,
+    "RGBA": 820,
+    "P": 34,
+    "CMYK": 1
+  },
+  "imbalance_after_cleaning": {
+    "max_class": "Yellow Rust",
+    "max_count": 1351,
+    "min_class": "Stem Fly",
+    "min_count": 172,
+    "imbalance_ratio": 7.85
+  },
+  "integrity_checks": {
+    "zero_md5_duplicates": true,
+    "zero_cross_split_md5_leakage": true,
+    "zero_cross_split_dhash_group_leakage": true,
+    "all_15_classes_in_all_splits": true,
+    "sample_30_images_verified_rgb_224": true
+  }
+}

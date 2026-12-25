@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "model_name": "SVM_RBF",
+    "model_family": "Kernel Margin-based",
+    "n_cv_candidates": 6,
+    "cv_train_macro_f1_mean": 0.9992,
+    "cv_macro_f1_mean": 0.821,
+    "cv_macro_f1_std": 0.0119,
+    "cv_accuracy_mean": 0.8417,
+    "cv_accuracy_std": 0.0105,
+    "cv_search_time_sec": 742.9,
+    "refit_time_sec": 14.49,
+    "val_accuracy": 0.8089,
+    "val_macro_precision": 0.8003,
+    "val_macro_recall": 0.7818,
+    "val_macro_f1": 0.7872,
+    "val_weighted_f1": 0.8072,
+    "val_infer_ms_per_img": 4.091,
+    "best_params": "{\"prep\": \"Normalizer()\", \"clf__gamma\": \"scale\", \"clf__C\": 10.0}"
+  },
+  "candidates": [
+    {
+      "model_name": "SVM_RBF",
+      "candidate_id": 1,
+      "params": "{\"prep\": \"Normalizer()\", \"clf__gamma\": \"scale\", \"clf__C\": 1.0}",
+      "cv_train_macro_f1_mean": 0.9705,
+      "cv_val_macro_f1_mean": 0.8032,
+      "cv_val_macro_f1_std": 0.0131,
+      "cv_val_acc_mean": 0.8195,
+      "cv_val_acc_std": 0.0122,
+      "mean_fit_time_sec": 202.52,
+      "is_best": false
+    },
+    {
+      "model_name": "SVM_RBF",
+      "candidate_id": 2,
+      "params": "{\"prep\": \"Normalizer()\", \"clf__gamma\": 0.5, \"clf__C\": 3.0}",
+      "cv_train_macro_f1_mean": 0.9869,
+      "cv_val_macro_f1_mean": 0.8181,
+      "cv_val_macro_f1_std": 0.0102,
+      "cv_val_acc_mean": 0.8363,
+      "cv_val_acc_std": 0.0107,
+      "mean_fit_time_sec": 155.6,
+      "is_best": false
+    },
+    {
+      "model_name": "SVM_RBF",
+      "candidate_id": 3,
+      "params": "{\"prep\": \"Normalizer()\", \"clf__gamma\": 2.0, \"clf__C\": 10.0}",
+      "cv_train_macro_f1_mean": NaN,
+      "cv_val_macro_f1_mean": NaN,
+      "cv_val_macro_f1_std": NaN,
+      "cv_val_acc_mean": NaN,
+      "cv_val_acc_std": NaN,
+      "mean_fit_time_sec": 199.7,
+      "is_best": false
+    },
+    {
+      "model_name": "SVM_RBF",
+      "candidate_id": 4,
+      "params": "{\"prep\": \"Normalizer()\", \"clf__gamma\": 0.5, \"clf__C\": 1.0}",
+      "cv_train_macro_f1_mean": 0.9257,
+      "cv_val_macro_f1_mean": 0.7892,
+      "cv_val_macro_f1_std": 0.0108,
+      "cv_val_acc_mean": 0.8059,
+      "cv_val_acc_std": 0.0106,
+      "mean_fit_time_sec": 154.32,
+      "is_best": false
+    },
+    {
+      "model_name": "SVM_RBF",
+      "candidate_id": 5,
+      "params": "{\"prep\": \"Normalizer()\", \"clf__gamma\": \"scale\", \"clf__C\": 10.0}",
+      "cv_train_macro_f1_mean": 0.9992,
+      "cv_val_macro_f1_mean": 0.821,
+      "cv_val_macro_f1_std": 0.0119,
+      "cv_val_acc_mean": 0.8417,
+      "cv_val_acc_std": 0.0105,
+      "mean_fit_time_sec": 186.0,
+      "is_best": true
+    },
+    {
+      "model_name": "SVM_RBF",
+      "candidate_id": 6,
+      "params": "{\"prep\": \"passthrough\", \"clf__gamma\": \"scale\", \"clf__C\": 1.0}",
+      "cv_train_macro_f1_mean": 0.9278,
+      "cv_val_macro_f1_mean": 0.75,
+      "cv_val_macro_f1_std": 0.0056,
+      "cv_val_acc_mean": 0.7635,
+      "cv_val_acc_std": 0.003,
+      "mean_fit_time_sec": 169.91,
+      "is_best": false
+    }
+  ]
+}

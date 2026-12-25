@@ -1,0 +1,106 @@
+class_a,class_b,pair,knn15_a_to_b_pct,knn15_b_to_a_pct,knn15_sym_overlap_pct,kmeans15_cluster_cosine,combined_overlap_score
+Aphid,Mite,Aphid <-> Mite,13.82,16.39,15.1,0.9929,0.4457
+Leaf Blight,Tan Spot,Leaf Blight <-> Tan Spot,16.76,14.02,15.39,0.981,0.4434
+Aphid,Stem Fly,Aphid <-> Stem Fly,4.22,16.33,10.28,0.9956,0.4153
+Blast,Smut,Blast <-> Smut,6.81,10.17,8.49,0.9665,0.3935
+Healthy,Septoria,Healthy <-> Septoria,2.72,11.47,7.09,0.9924,0.3934
+Black Rust,Leaf Blight,Black Rust <-> Leaf Blight,8.9,4.4,6.65,0.985,0.388
+Black Rust,Tan Spot,Black Rust <-> Tan Spot,9.86,4.12,6.99,0.9577,0.3806
+Fusarium Head Blight,Smut,Fusarium Head Blight <-> Smut,3.24,8.72,5.98,0.9235,0.3621
+Mite,Stem Fly,Mite <-> Stem Fly,1.11,3.0,2.06,0.9877,0.3591
+Black Rust,Brown Rust,Black Rust <-> Brown Rust,13.19,2.91,8.05,0.8729,0.3578
+Black Rust,Septoria,Black Rust <-> Septoria,3.25,3.24,3.24,0.9367,0.3489
+Healthy,Leaf Blight,Healthy <-> Leaf Blight,1.4,4.67,3.03,0.9397,0.3486
+Leaf Blight,Septoria,Leaf Blight <-> Septoria,1.74,1.92,1.83,0.9583,0.3473
+Brown Rust,Leaf Blight,Brown Rust <-> Leaf Blight,3.65,8.7,6.17,0.8776,0.3473
+Black Rust,Healthy,Black Rust <-> Healthy,7.57,1.34,4.45,0.9075,0.3466
+Brown Rust,Tan Spot,Brown Rust <-> Tan Spot,4.37,9.4,6.88,0.8545,0.3438
+Septoria,Tan Spot,Septoria <-> Tan Spot,3.37,2.29,2.83,0.9183,0.3398
+Blast,Fusarium Head Blight,Blast <-> Fusarium Head Blight,7.49,3.12,5.31,0.8679,0.3383
+Brown Rust,Septoria,Brown Rust <-> Septoria,2.45,6.67,4.56,0.8813,0.3381
+Healthy,Tan Spot,Healthy <-> Tan Spot,2.02,4.39,3.2,0.8918,0.333
+Leaf Blight,Mildew,Leaf Blight <-> Mildew,11.15,4.96,8.06,0.7747,0.3235
+Brown Rust,Healthy,Brown Rust <-> Healthy,5.48,3.17,4.32,0.8428,0.3231
+Common Root Rot,Smut,Common Root Rot <-> Smut,6.27,5.7,5.99,0.8075,0.3215
+Mildew,Septoria,Mildew <-> Septoria,3.03,8.78,5.91,0.7967,0.3173
+Healthy,Mildew,Healthy <-> Mildew,4.34,7.22,5.78,0.7846,0.3122
+Mildew,Tan Spot,Mildew <-> Tan Spot,4.61,8.62,6.62,0.7532,0.3066
+Blast,Common Root Rot,Blast <-> Common Root Rot,4.43,6.34,5.38,0.7732,0.3056
+Black Rust,Mildew,Black Rust <-> Mildew,7.88,2.14,5.01,0.7592,0.2983
+Brown Rust,Mildew,Brown Rust <-> Mildew,3.58,3.05,3.31,0.7225,0.2744
+Common Root Rot,Tan Spot,Common Root Rot <-> Tan Spot,7.93,4.85,6.39,0.5619,0.2382
+Healthy,Yellow Rust,Healthy <-> Yellow Rust,4.92,2.93,3.92,0.5734,0.2262
+Septoria,Yellow Rust,Septoria <-> Yellow Rust,8.29,1.93,5.11,0.5486,0.2252
+Brown Rust,Yellow Rust,Brown Rust <-> Yellow Rust,7.29,3.41,5.35,0.5282,0.2196
+Common Root Rot,Fusarium Head Blight,Common Root Rot <-> Fusarium Head Blight,2.09,1.12,1.6,0.5822,0.2142
+Common Root Rot,Mite,Common Root Rot <-> Mite,7.22,4.5,5.86,0.4939,0.211
+Leaf Blight,Yellow Rust,Leaf Blight <-> Yellow Rust,4.45,0.64,2.55,0.5369,0.2044
+Tan Spot,Yellow Rust,Tan Spot <-> Yellow Rust,4.19,0.8,2.49,0.5056,0.1932
+Black Rust,Yellow Rust,Black Rust <-> Yellow Rust,3.28,0.82,2.05,0.5124,0.1926
+Common Root Rot,Leaf Blight,Common Root Rot <-> Leaf Blight,5.29,2.59,3.94,0.4767,0.1925
+Aphid,Common Root Rot,Aphid <-> Common Root Rot,2.04,4.06,3.05,0.4809,0.1881
+Smut,Tan Spot,Smut <-> Tan Spot,4.98,3.82,4.4,0.4438,0.1839
+Aphid,Tan Spot,Aphid <-> Tan Spot,5.15,5.38,5.27,0.4237,0.1825
+Mite,Tan Spot,Mite <-> Tan Spot,6.49,7.23,6.86,0.3873,0.1801
+Black Rust,Common Root Rot,Black Rust <-> Common Root Rot,1.8,1.77,1.79,0.4611,0.173
+Mildew,Yellow Rust,Mildew <-> Yellow Rust,3.05,2.04,2.54,0.437,0.1695
+Common Root Rot,Stem Fly,Common Root Rot <-> Stem Fly,0.41,1.28,0.84,0.4562,0.1652
+Black Rust,Smut,Black Rust <-> Smut,2.78,1.44,2.11,0.4286,0.1637
+Leaf Blight,Smut,Leaf Blight <-> Smut,4.02,4.21,4.11,0.3788,0.1593
+Stem Fly,Tan Spot,Stem Fly <-> Tan Spot,2.61,0.72,1.67,0.3985,0.1503
+Blast,Tan Spot,Blast <-> Tan Spot,4.82,3.29,4.06,0.3188,0.1379
+Black Rust,Fusarium Head Blight,Black Rust <-> Fusarium Head Blight,2.03,0.33,1.18,0.3695,0.137
+Aphid,Leaf Blight,Aphid <-> Leaf Blight,3.97,5.18,4.57,0.2838,0.1291
+Fusarium Head Blight,Tan Spot,Fusarium Head Blight <-> Tan Spot,1.79,2.3,2.05,0.3276,0.1279
+Black Rust,Blast,Black Rust <-> Blast,2.43,1.28,1.86,0.3126,0.1215
+Fusarium Head Blight,Leaf Blight,Fusarium Head Blight <-> Leaf Blight,1.35,3.4,2.37,0.2919,0.1176
+Brown Rust,Common Root Rot,Brown Rust <-> Common Root Rot,0.51,2.3,1.4,0.299,0.1138
+Aphid,Smut,Aphid <-> Smut,1.79,3.4,2.59,0.2752,0.1132
+Blast,Leaf Blight,Blast <-> Leaf Blight,3.33,2.74,3.03,0.2635,0.112
+Leaf Blight,Mite,Leaf Blight <-> Mite,3.53,2.73,3.13,0.2472,0.1069
+Mite,Smut,Mite <-> Smut,1.69,1.89,1.79,0.2532,0.1003
+Leaf Blight,Stem Fly,Leaf Blight <-> Stem Fly,1.09,1.94,1.51,0.2544,0.0989
+Common Root Rot,Septoria,Common Root Rot <-> Septoria,0.57,0.44,0.51,0.2715,0.0983
+Common Root Rot,Healthy,Common Root Rot <-> Healthy,2.46,0.26,1.36,0.2459,0.0949
+Common Root Rot,Mildew,Common Root Rot <-> Mildew,2.53,0.48,1.5,0.2396,0.0936
+Smut,Stem Fly,Smut <-> Stem Fly,0.76,2.39,1.58,0.2208,0.0875
+Aphid,Black Rust,Aphid <-> Black Rust,1.09,2.7,1.89,0.2135,0.087
+Aphid,Brown Rust,Aphid <-> Brown Rust,2.73,1.39,2.06,0.1902,0.08
+Mildew,Stem Fly,Mildew <-> Stem Fly,0.77,6.61,3.69,0.145,0.0747
+Aphid,Mildew,Aphid <-> Mildew,3.44,1.88,2.66,0.1627,0.0743
+Brown Rust,Mite,Brown Rust <-> Mite,1.34,3.44,2.39,0.1614,0.072
+Aphid,Healthy,Aphid <-> Healthy,2.11,0.57,1.34,0.1699,0.0682
+Black Rust,Mite,Black Rust <-> Mite,1.25,0.61,0.93,0.176,0.0676
+Brown Rust,Stem Fly,Brown Rust <-> Stem Fly,0.22,1.06,0.64,0.1791,0.0668
+Black Rust,Stem Fly,Black Rust <-> Stem Fly,0.49,0.5,0.5,0.1777,0.0654
+Septoria,Smut,Septoria <-> Smut,0.36,0.27,0.31,0.1809,0.0654
+Aphid,Septoria,Aphid <-> Septoria,0.72,0.77,0.75,0.172,0.0651
+Mildew,Smut,Mildew <-> Smut,0.76,2.4,1.58,0.1474,0.0618
+Brown Rust,Smut,Brown Rust <-> Smut,0.38,1.14,0.76,0.1615,0.0615
+Common Root Rot,Yellow Rust,Common Root Rot <-> Yellow Rust,1.67,0.09,0.88,0.1556,0.0602
+Healthy,Stem Fly,Healthy <-> Stem Fly,0.44,2.5,1.47,0.1411,0.0589
+Healthy,Smut,Healthy <-> Smut,0.34,1.04,0.69,0.1545,0.0585
+Mildew,Mite,Mildew <-> Mite,0.99,2.03,1.51,0.1389,0.0584
+Healthy,Mite,Healthy <-> Mite,0.17,0.95,0.56,0.1423,0.0534
+Mite,Septoria,Mite <-> Septoria,0.42,0.44,0.43,0.1432,0.0529
+Septoria,Stem Fly,Septoria <-> Stem Fly,0.22,0.17,0.19,0.1455,0.0522
+Aphid,Blast,Aphid <-> Blast,1.97,1.72,1.85,0.1122,0.0513
+Fusarium Head Blight,Septoria,Fusarium Head Blight <-> Septoria,0.55,1.92,1.23,0.1203,0.0501
+Aphid,Fusarium Head Blight,Aphid <-> Fusarium Head Blight,3.37,1.18,2.27,0.0914,0.0468
+Aphid,Yellow Rust,Aphid <-> Yellow Rust,1.46,0.17,0.81,0.1068,0.0427
+Stem Fly,Yellow Rust,Stem Fly <-> Yellow Rust,3.17,0.03,1.6,0.0908,0.0422
+Smut,Yellow Rust,Smut <-> Yellow Rust,1.53,0.13,0.83,0.1012,0.0408
+Fusarium Head Blight,Mildew,Fusarium Head Blight <-> Mildew,0.93,1.42,1.17,0.0884,0.0386
+Mite,Yellow Rust,Mite <-> Yellow Rust,1.79,0.2,1.0,0.0899,0.0379
+Blast,Mite,Blast <-> Mite,1.12,0.95,1.04,0.0891,0.0379
+Fusarium Head Blight,Healthy,Fusarium Head Blight <-> Healthy,0.74,0.42,0.58,0.0911,0.0357
+Brown Rust,Fusarium Head Blight,Brown Rust <-> Fusarium Head Blight,0.8,0.4,0.6,0.0831,0.033
+Blast,Septoria,Blast <-> Septoria,0.57,0.71,0.64,0.072,0.0294
+Blast,Mildew,Blast <-> Mildew,1.39,0.52,0.96,0.0613,0.0277
+Fusarium Head Blight,Mite,Fusarium Head Blight <-> Mite,0.65,0.73,0.69,0.0653,0.0273
+Blast,Stem Fly,Blast <-> Stem Fly,0.15,0.67,0.41,0.0696,0.027
+Blast,Brown Rust,Blast <-> Brown Rust,0.91,0.4,0.65,0.0597,0.0252
+Fusarium Head Blight,Yellow Rust,Fusarium Head Blight <-> Yellow Rust,0.09,0.43,0.26,0.0665,0.025
+Blast,Healthy,Blast <-> Healthy,0.78,0.45,0.61,0.0486,0.021
+Blast,Yellow Rust,Blast <-> Yellow Rust,0.7,0.11,0.41,0.0396,0.0165
+Fusarium Head Blight,Stem Fly,Fusarium Head Blight <-> Stem Fly,0.09,1.28,0.68,0.0252,0.0133

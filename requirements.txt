@@ -1,0 +1,31 @@
+# =============================================================================
+# Wheat Plant Diseases — Local Python Dependencies (GĐ 1 - GĐ 5)
+# =============================================================================
+# LƯU Ý: Cài PyTorch + torchvision TRƯỚC khi chạy `pip install -r requirements.txt`:
+#   - GPU NVIDIA RTX 50-series (VD: RTX 5060 Ti, Blackwell sm_120):
+#       pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#   - GPU NVIDIA RTX 30/40-series:
+#       pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+#   - Chỉ dùng CPU / macOS Apple Silicon:
+#       pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# =============================================================================
+
+numpy>=1.26,<3.0
+pandas>=2.2
+pillow>=10.3
+scikit-learn>=1.5
+scipy>=1.13
+matplotlib>=3.9
+seaborn>=0.13
+tqdm>=4.66
+joblib>=1.4
+umap-learn>=0.5.6
+lightgbm>=4.5
+timm>=1.0
+ipykernel>=6.29
+jupyterlab>=4.2
+
+# Hướng A (GĐ 6–9): SAM, YOLO-cls, demo, dựng báo cáo Word
+ultralytics>=8.3
+gradio>=4.0
+python-docx>=1.1

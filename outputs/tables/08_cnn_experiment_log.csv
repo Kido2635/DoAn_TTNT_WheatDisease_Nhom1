@@ -1,0 +1,4 @@
+﻿exp_id,round,arch,arch_display,params_m,batch_size,lr_ft,weight_decay,dropout,label_smoothing,best_epoch,epochs_ran,train_time_sec,val_accuracy,val_macro_precision,val_macro_recall,val_macro_f1,val_weighted_f1,val_infer_ms_per_img,checkpoint_path,model_family,config,variant,class_weights
+effnet_tuned_orig,A_tuned_orig,efficientnet_b0,EfficientNet-B0,4.027,32,0.0001,0.01,0.3,0.1,37,43,729.7,0.8767,0.8682,0.8604,0.8633,0.8762,0.7543,outputs/models/08_dl_effnet_tuned_orig.pth,CNN,tuned,orig,sqrt_inverse_freq_train
+effnet_baseline_orig,A_baseline_orig,efficientnet_b0,EfficientNet-B0,4.027,32,0.0001,0.01,0.2,0.0,16,17,300.9,0.8547,0.8448,0.8327,0.8365,0.8554,0.6862,outputs/models/08_dl_effnet_baseline_orig.pth,CNN,baseline,orig,uniform
+effnet_tuned_sam,A_tuned_sam,efficientnet_b0,EfficientNet-B0,4.027,32,0.0001,0.01,0.3,0.1,23,30,463.5,0.7937,0.7691,0.7664,0.765,0.7931,0.7855,outputs/models/08_dl_effnet_tuned_sam.pth,CNN,tuned,sam,sqrt_inverse_freq_train

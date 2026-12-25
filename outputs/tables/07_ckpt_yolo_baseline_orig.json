@@ -1,0 +1,29 @@
+{
+  "exp_id": "yolo_baseline_orig",
+  "model_family": "YOLO-cls",
+  "base_weights": "yolo11s-cls.pt",
+  "config": "baseline",
+  "variant": "orig",
+  "hyperparams": {
+    "epochs": 20,
+    "imgsz": 224,
+    "batch": 16,
+    "optimizer": "SGD",
+    "lr0": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "cos_lr": false,
+    "warmup_epochs": 0,
+    "patience": 100,
+    "dropout": 0.0
+  },
+  "epochs_ran": 20,
+  "train_time_sec": 336.6,
+  "selection_note": "Ultralytics giữ best.pt theo top-1 acc trên val; bảng xếp hạng dùng Val Macro F1.",
+  "val_accuracy": 0.8248,
+  "val_macro_precision": 0.8178,
+  "val_macro_recall": 0.7866,
+  "val_macro_f1": 0.7975,
+  "val_weighted_f1": 0.8234,
+  "checkpoint_path": "outputs/models/07_yolo_baseline_orig.pt"
+}

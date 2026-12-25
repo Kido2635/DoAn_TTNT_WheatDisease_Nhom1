@@ -1,0 +1,4 @@
+split_role,original_split_name,original_count_valid_imgs,original_pct,new_stratified_count,new_stratified_pct
+train,train,13104,92.58,7611,69.91
+val,valid,300,2.12,1638,15.05
+test,test,750,5.3,1638,15.05

@@ -1,0 +1,30 @@
+{
+  "exp_id": "yolo_tuned_sam",
+  "model_family": "YOLO-cls",
+  "base_weights": "yolo11s-cls.pt",
+  "config": "tuned",
+  "variant": "sam",
+  "hyperparams": {
+    "epochs": 50,
+    "imgsz": 224,
+    "batch": 32,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "weight_decay": 0.0001,
+    "cos_lr": true,
+    "warmup_epochs": 3,
+    "patience": 7,
+    "dropout": 0.3,
+    "hsv_h": 0.01
+  },
+  "epochs_ran": 50,
+  "train_time_sec": 545.4,
+  "selection_note": "Ultralytics giữ best.pt theo top-1 acc trên val; bảng xếp hạng dùng Val Macro F1.",
+  "val_accuracy": 0.7698,
+  "val_macro_precision": 0.7434,
+  "val_macro_recall": 0.7366,
+  "val_macro_f1": 0.736,
+  "val_weighted_f1": 0.7641,
+  "checkpoint_path": "outputs/models/07_yolo_tuned_sam.pt"
+}

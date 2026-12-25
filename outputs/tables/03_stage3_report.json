@@ -1,0 +1,282 @@
+{
+  "random_seed": 42,
+  "feature_input": {
+    "file": "outputs/features/features_pca.npz",
+    "n_train": 7611,
+    "n_val": 1638,
+    "n_features": 1285,
+    "test_set_touched": false
+  },
+  "cv_strategy": "5-Fold StratifiedKFold (shuffle=True, random_state=42) inside sklearn.pipeline.Pipeline, optimized for f1_macro",
+  "models_comparison": [
+    {
+      "model_name": "SVM_RBF",
+      "model_family": "Kernel Margin-based",
+      "n_cv_candidates": 6,
+      "cv_train_macro_f1_mean": 0.9992,
+      "cv_macro_f1_mean": 0.821,
+      "cv_macro_f1_std": 0.0119,
+      "cv_accuracy_mean": 0.8417,
+      "cv_accuracy_std": 0.0105,
+      "cv_search_time_sec": 742.9,
+      "refit_time_sec": 14.49,
+      "val_accuracy": 0.8089,
+      "val_macro_precision": 0.8003,
+      "val_macro_recall": 0.7818,
+      "val_macro_f1": 0.7872,
+      "val_weighted_f1": 0.8072,
+      "val_infer_ms_per_img": 4.091,
+      "best_params": "{\"prep\": \"Normalizer()\", \"clf__gamma\": \"scale\", \"clf__C\": 10.0}"
+    },
+    {
+      "model_name": "LightGBM",
+      "model_family": "Gradient Boosting (Leaf-wise)",
+      "n_cv_candidates": 6,
+      "cv_train_macro_f1_mean": 0.9996,
+      "cv_macro_f1_mean": 0.7405,
+      "cv_macro_f1_std": 0.0113,
+      "cv_accuracy_mean": 0.7634,
+      "cv_accuracy_std": 0.0107,
+      "cv_search_time_sec": 110.6,
+      "refit_time_sec": 4.26,
+      "val_accuracy": 0.7454,
+      "val_macro_precision": 0.7459,
+      "val_macro_recall": 0.6983,
+      "val_macro_f1": 0.7107,
+      "val_weighted_f1": 0.7427,
+      "val_infer_ms_per_img": 0.0257,
+      "best_params": "{\"clf__subsample\": 0.8, \"clf__reg_lambda\": 5.0, \"clf__num_leaves\": 15, \"clf__n_estimators\": 240, \"clf__min_child_samples\": 20, \"clf__learning_rate\": 0.05, \"clf__colsample_bytree\": 0.08}"
+    },
+    {
+      "model_name": "RandomForest",
+      "model_family": "Bagging Ensemble",
+      "n_cv_candidates": 6,
+      "cv_train_macro_f1_mean": 0.9999,
+      "cv_macro_f1_mean": 0.711,
+      "cv_macro_f1_std": 0.0131,
+      "cv_accuracy_mean": 0.7338,
+      "cv_accuracy_std": 0.0115,
+      "cv_search_time_sec": 118.5,
+      "refit_time_sec": 6.23,
+      "val_accuracy": 0.6911,
+      "val_macro_precision": 0.6828,
+      "val_macro_recall": 0.6635,
+      "val_macro_f1": 0.6651,
+      "val_weighted_f1": 0.6847,
+      "val_infer_ms_per_img": 0.0309,
+      "best_params": "{\"clf__n_estimators\": 200, \"clf__min_samples_leaf\": 1, \"clf__max_features\": 0.04, \"clf__max_depth\": 20, \"clf__class_weight\": \"balanced\"}"
+    }
+  ],
+  "best_classical_ml": {
+    "model_name": "SVM_RBF",
+    "model_family": "Kernel Margin-based",
+    "val_macro_f1": 0.7872,
+    "val_accuracy": 0.8089,
+    "val_macro_precision": 0.8003,
+    "val_macro_recall": 0.7818,
+    "val_weighted_f1": 0.8072,
+    "saved_model_path": "outputs/models/best_classical_ml.joblib"
+  },
+  "val_worst_5_classes": [
+    {
+      "label_id": 13,
+      "label_name": "Tan Spot",
+      "val_support": 107,
+      "precision": 0.6067,
+      "recall": 0.5047,
+      "f1_score": 0.551
+    },
+    {
+      "label_id": 7,
+      "label_name": "Leaf Blight",
+      "val_support": 93,
+      "precision": 0.57,
+      "recall": 0.6129,
+      "f1_score": 0.5907
+    },
+    {
+      "label_id": 1,
+      "label_name": "Black Rust",
+      "val_support": 50,
+      "precision": 0.6327,
+      "recall": 0.62,
+      "f1_score": 0.6263
+    },
+    {
+      "label_id": 11,
+      "label_name": "Smut",
+      "val_support": 79,
+      "precision": 0.9074,
+      "recall": 0.6203,
+      "f1_score": 0.7368
+    },
+    {
+      "label_id": 9,
+      "label_name": "Mite",
+      "val_support": 116,
+      "precision": 0.7132,
+      "recall": 0.7931,
+      "f1_score": 0.751
+    }
+  ],
+  "val_best_5_classes": [
+    {
+      "label_id": 14,
+      "label_name": "Yellow Rust",
+      "val_support": 203,
+      "precision": 0.9692,
+      "recall": 0.931,
+      "f1_score": 0.9497
+    },
+    {
+      "label_id": 5,
+      "label_name": "Fusarium Head Blight",
+      "val_support": 97,
+      "precision": 0.9263,
+      "recall": 0.9072,
+      "f1_score": 0.9167
+    },
+    {
+      "label_id": 6,
+      "label_name": "Healthy",
+      "val_support": 156,
+      "precision": 0.8466,
+      "recall": 0.9551,
+      "f1_score": 0.8976
+    },
+    {
+      "label_id": 2,
+      "label_name": "Blast",
+      "val_support": 88,
+      "precision": 0.7905,
+      "recall": 0.9432,
+      "f1_score": 0.8601
+    },
+    {
+      "label_id": 3,
+      "label_name": "Brown Rust",
+      "val_support": 182,
+      "precision": 0.8449,
+      "recall": 0.8681,
+      "f1_score": 0.8564
+    }
+  ],
+  "val_false_negative_to_healthy": {
+    "count": 27,
+    "total_diseased_val": 1482,
+    "rate_pct": 1.82
+  },
+  "top10_val_confused_pairs": [
+    {
+      "pair": "Leaf Blight <-> Tan Spot",
+      "a_pred_b": 13,
+      "b_pred_a": 16,
+      "total_misclassified": 29,
+      "a_to_b_row_pct": 13.98,
+      "b_to_a_row_pct": 14.95
+    },
+    {
+      "pair": "Aphid <-> Mite",
+      "a_pred_b": 14,
+      "b_pred_a": 8,
+      "total_misclassified": 22,
+      "a_to_b_row_pct": 10.69,
+      "b_to_a_row_pct": 6.9
+    },
+    {
+      "pair": "Mite <-> Tan Spot",
+      "a_pred_b": 7,
+      "b_pred_a": 8,
+      "total_misclassified": 15,
+      "a_to_b_row_pct": 6.03,
+      "b_to_a_row_pct": 7.48
+    },
+    {
+      "pair": "Brown Rust <-> Tan Spot",
+      "a_pred_b": 4,
+      "b_pred_a": 10,
+      "total_misclassified": 14,
+      "a_to_b_row_pct": 2.2,
+      "b_to_a_row_pct": 9.35
+    },
+    {
+      "pair": "Brown Rust <-> Healthy",
+      "a_pred_b": 11,
+      "b_pred_a": 2,
+      "total_misclassified": 13,
+      "a_to_b_row_pct": 6.04,
+      "b_to_a_row_pct": 1.28
+    },
+    {
+      "pair": "Blast <-> Smut",
+      "a_pred_b": 1,
+      "b_pred_a": 12,
+      "total_misclassified": 13,
+      "a_to_b_row_pct": 1.14,
+      "b_to_a_row_pct": 15.19
+    },
+    {
+      "pair": "Common Root Rot <-> Mite",
+      "a_pred_b": 9,
+      "b_pred_a": 3,
+      "total_misclassified": 12,
+      "a_to_b_row_pct": 10.34,
+      "b_to_a_row_pct": 2.59
+    },
+    {
+      "pair": "Healthy <-> Mildew",
+      "a_pred_b": 3,
+      "b_pred_a": 7,
+      "total_misclassified": 10,
+      "a_to_b_row_pct": 1.92,
+      "b_to_a_row_pct": 4.12
+    },
+    {
+      "pair": "Leaf Blight <-> Mildew",
+      "a_pred_b": 2,
+      "b_pred_a": 8,
+      "total_misclassified": 10,
+      "a_to_b_row_pct": 2.15,
+      "b_to_a_row_pct": 4.71
+    },
+    {
+      "pair": "Leaf Blight <-> Smut",
+      "a_pred_b": 2,
+      "b_pred_a": 8,
+      "total_misclassified": 10,
+      "a_to_b_row_pct": 2.15,
+      "b_to_a_row_pct": 10.13
+    }
+  ],
+  "g2_top3_hypothesis_vs_g3_baseline": [
+    {
+      "pair": "Aphid <-> Mite",
+      "g2_knn15_overlap_pct": 15.1,
+      "g3_val_a_to_b_cnt": 14,
+      "g3_val_b_to_a_cnt": 8,
+      "g3_val_a_to_b_pct": 10.69,
+      "g3_val_b_to_a_pct": 6.9
+    },
+    {
+      "pair": "Leaf Blight <-> Tan Spot",
+      "g2_knn15_overlap_pct": 15.39,
+      "g3_val_a_to_b_cnt": 13,
+      "g3_val_b_to_a_cnt": 16,
+      "g3_val_a_to_b_pct": 13.98,
+      "g3_val_b_to_a_pct": 14.95
+    },
+    {
+      "pair": "Aphid <-> Stem Fly",
+      "g2_knn15_overlap_pct": 10.28,
+      "g3_val_a_to_b_cnt": 1,
+      "g3_val_b_to_a_cnt": 4,
+      "g3_val_a_to_b_pct": 0.76,
+      "g3_val_b_to_a_pct": 15.38
+    }
+  ],
+  "zero_leakage_checks": {
+    "test_set_never_loaded": true,
+    "md5_train_val_disjoint": true,
+    "pipeline_prevents_fold_leakage": true
+  }
+}

@@ -1,0 +1,7 @@
+﻿exp_id,kich_ban,du_lieu,model_family,config,variant,val_macro_f1,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,latency_ms_per_img,is_champion_by_val
+yolo_baseline_orig,1. YOLO-cls (Baseline),Ảnh gốc,YOLO-cls,baseline,orig,0.7975,0.8266,0.8181,0.7966,0.8048,0.8266,6.147,False
+yolo_tuned_orig,2. YOLO-cls (Tuned),Ảnh gốc,YOLO-cls,tuned,orig,0.8185,0.8327,0.8342,0.8047,0.8147,0.8351,6.288,False
+yolo_tuned_sam,3. YOLO-cls (Tuned),Ảnh qua SAM,YOLO-cls,tuned,sam,0.736,0.7503,0.7302,0.6978,0.706,0.7465,5.918,False
+effnet_baseline_orig,4. EfficientNet-B0 (Baseline),Ảnh gốc,CNN,baseline,orig,0.8365,0.8309,0.8185,0.8135,0.813,0.833,14.675,False
+effnet_tuned_orig,5. EfficientNet-B0 (Tuned),Ảnh gốc,CNN,tuned,orig,0.8633,0.851,0.8325,0.835,0.8323,0.8523,15.259,True
+effnet_tuned_sam,6. EfficientNet-B0 (Tuned),Ảnh qua SAM,CNN,tuned,sam,0.765,0.7643,0.7463,0.7377,0.7378,0.7656,14.69,False

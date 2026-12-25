@@ -1,0 +1,56 @@
+pair,a_pred_b,b_pred_a,total_misclassified,a_to_b_row_pct,b_to_a_row_pct
+Leaf Blight <-> Tan Spot,13,16,29,13.98,14.95
+Aphid <-> Mite,14,8,22,10.69,6.9
+Mite <-> Tan Spot,7,8,15,6.03,7.48
+Brown Rust <-> Tan Spot,4,10,14,2.2,9.35
+Brown Rust <-> Healthy,11,2,13,6.04,1.28
+Blast <-> Smut,1,12,13,1.14,15.19
+Common Root Rot <-> Mite,9,3,12,10.34,2.59
+Healthy <-> Mildew,3,7,10,1.92,4.12
+Leaf Blight <-> Mildew,2,8,10,2.15,4.71
+Leaf Blight <-> Smut,2,8,10,2.15,10.13
+Black Rust <-> Tan Spot,5,5,10,10.0,4.67
+Blast <-> Fusarium Head Blight,4,5,9,4.55,5.15
+Mildew <-> Tan Spot,4,5,9,2.35,4.67
+Septoria <-> Yellow Rust,2,5,7,3.77,2.46
+Black Rust <-> Brown Rust,4,3,7,8.0,1.65
+Aphid <-> Leaf Blight,2,5,7,1.53,5.38
+Black Rust <-> Leaf Blight,5,2,7,10.0,2.15
+Aphid <-> Mildew,4,2,6,3.05,1.18
+Common Root Rot <-> Tan Spot,2,4,6,2.3,3.74
+Mildew <-> Yellow Rust,1,5,6,0.59,2.46
+Aphid <-> Stem Fly,1,4,5,0.76,15.38
+Aphid <-> Smut,0,5,5,0.0,6.33
+Mildew <-> Mite,2,3,5,1.18,2.59
+Brown Rust <-> Septoria,2,3,5,1.1,5.66
+Aphid <-> Brown Rust,2,2,4,1.53,1.1
+Brown Rust <-> Mildew,2,2,4,1.1,1.18
+Black Rust <-> Healthy,3,1,4,6.0,0.64
+Leaf Blight <-> Mite,1,3,4,1.08,2.59
+Brown Rust <-> Leaf Blight,0,3,3,0.0,3.23
+Healthy <-> Yellow Rust,1,2,3,0.64,0.99
+Mildew <-> Septoria,1,2,3,0.59,3.77
+Black Rust <-> Mildew,1,2,3,2.0,1.18
+Aphid <-> Common Root Rot,0,3,3,0.0,3.45
+Black Rust <-> Common Root Rot,1,2,3,2.0,2.3
+Fusarium Head Blight <-> Mildew,0,3,3,0.0,1.76
+Common Root Rot <-> Smut,0,3,3,0.0,3.8
+Black Rust <-> Septoria,0,3,3,0.0,5.66
+Blast <-> Tan Spot,0,2,2,0.0,1.87
+Blast <-> Leaf Blight,0,2,2,0.0,2.15
+Mite <-> Stem Fly,0,2,2,0.0,7.69
+Mildew <-> Smut,0,2,2,0.0,2.53
+Fusarium Head Blight <-> Smut,2,0,2,2.06,0.0
+Leaf Blight <-> Yellow Rust,2,0,2,2.15,0.0
+Septoria <-> Tan Spot,0,2,2,0.0,1.87
+Common Root Rot <-> Leaf Blight,1,1,2,1.15,1.08
+Brown Rust <-> Yellow Rust,0,2,2,0.0,0.99
+Healthy <-> Leaf Blight,0,2,2,0.0,2.15
+Brown Rust <-> Common Root Rot,0,1,1,0.0,1.15
+Blast <-> Common Root Rot,0,1,1,0.0,1.15
+Aphid <-> Tan Spot,0,1,1,0.0,0.93
+Aphid <-> Healthy,1,0,1,0.76,0.0
+Aphid <-> Fusarium Head Blight,0,1,1,0.0,1.03
+Fusarium Head Blight <-> Mite,1,0,1,1.03,0.0
+Healthy <-> Septoria,0,1,1,0.0,1.89
+Leaf Blight <-> Septoria,1,0,1,1.08,0.0

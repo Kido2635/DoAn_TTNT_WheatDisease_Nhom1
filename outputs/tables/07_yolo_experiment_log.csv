@@ -1,0 +1,4 @@
+﻿exp_id,model_family,base_weights,config,variant,epochs_ran,train_time_sec,selection_note,val_accuracy,val_macro_precision,val_macro_recall,val_macro_f1,val_weighted_f1,checkpoint_path
+yolo_tuned_orig,YOLO-cls,yolo11s-cls.pt,tuned,orig,46,471.4,Ultralytics giữ best.pt theo top-1 acc trên val; bảng xếp hạng dùng Val Macro F1.,0.8431,0.8344,0.8122,0.8185,0.8429,outputs/models/07_yolo_tuned_orig.pt
+yolo_baseline_orig,YOLO-cls,yolo11s-cls.pt,baseline,orig,20,336.6,Ultralytics giữ best.pt theo top-1 acc trên val; bảng xếp hạng dùng Val Macro F1.,0.8248,0.8178,0.7866,0.7975,0.8234,outputs/models/07_yolo_baseline_orig.pt
+yolo_tuned_sam,YOLO-cls,yolo11s-cls.pt,tuned,sam,50,545.4,Ultralytics giữ best.pt theo top-1 acc trên val; bảng xếp hạng dùng Val Macro F1.,0.7698,0.7434,0.7366,0.736,0.7641,outputs/models/07_yolo_tuned_sam.pt
